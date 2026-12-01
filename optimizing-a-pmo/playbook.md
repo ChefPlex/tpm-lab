@@ -20,8 +20,11 @@ Everything else waits until months 4 to 9. While trust is still being built, ele
 
 **Meet the people in the PMO.** Tell them what is changing, what is not decided yet, and when it will be. Be honest that roles are not settled, and do not promise outcomes you cannot keep.
 
+**Build a knowledge base from what already exists.** Start in week one and have it working by day 30. Gather the status reports, old program and project documents, charters, decks and post-mortems into one place, and load them into an AI notebook or private LLM workspace that cites its sources (NotebookLM or an enterprise equivalent). Use it to answer four questions: what is already in place, what works and what does not, what older programs tried and why they stopped, and which standards already exist on paper. Draft the first standards from it, and build the hand-off dashboard from the existing status reports instead of a new round of data calls. **Data handling:** use only a tool the company has approved for internal data, keep it inside the company's tenant, leave out personnel files and anything under legal hold, and treat every answer as a lead to check against the source document, never as a finding.
+
 ## Weeks 3 to 6: diagnose
 
+- **Ask the knowledge base before asking people.** Bring what it found into the interviews, so the conversations confirm or correct it instead of starting from zero.
 - **Separate conversations** with the PMO staff, engineering leaders, product leaders, security and finance. Ask each the same questions: What do you think we are doing? What do you see us doing day to day? What are we supposed to be doing? Where does it break: people, time, money or communication? What would you stop tomorrow? What would you miss?
 - **Find which kind of trust needs work** for each group. Is the concern about ability (late, inaccurate or slow information), benevolence (accurate, but costly to them), or integrity (reports that do not match what they see, or oversight that feels like checking up on them)? The repair is different for each.
 - **Inventory** every report and recurring meeting the PMO owns, with the hours it costs.
