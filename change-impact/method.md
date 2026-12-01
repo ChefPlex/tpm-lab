@@ -63,6 +63,8 @@ Set the levels at kickoff, in the charter, so that nobody has to ask who decides
 
 Record every change in the change log, approved or not: the request, the impact found, the option chosen, who decided, and the date. Then update the baseline. A program that takes changes without re-baselining reports variance against a plan that no longer exists.
 
+When the change is delivered, close its entry in the log and note how the actual days and cost compared with the estimate. That comparison makes the next estimate better.
+
 ## Worked example
 
 Illustrative figures. A system replacement, in working days. Loaded cost: $800 a day per person. Six people stay on the program while it runs, so the run rate is $4,800 a day. The change work below is done by people brought in for it, outside the six, so their days are new spend. If someone already on the team does it instead, do not count their days again: the run rate already pays for them, and the cost is the work they put down to do it.
