@@ -51,7 +51,7 @@ Everything else waits until months 4 to 9. While trust is still being built, ele
 - **Month 6:** review with the sponsor of when to change course. Continue, change course, or stop.
 - **Months 6 to 9:** retire the old dashboard. Finish the people plan. First quarterly note to leadership on the three systemic causes slowing the portfolio, with the evidence and the decision each one needs.
 - **Months 9 to 12:** review the money ledger with Finance. Forecast in ranges where the data allows it. Retire the first mechanisms whose cost is now higher than their value. Measure how often teams ask for a TPM on their own initiative.
-- **Year two:** make the changes permanent. Keep the charter current and the sponsor close. A change of sponsor resets the clock.
+- **Year two:** make the changes permanent. Keep the charter current and the sponsor close. A change of sponsor resets the clock. When the changes run as normal operations, close the improvement plan with the sponsor: what was delivered against the charter, what moved to a permanent owner, and the lessons for the next change.
 
 ## When to change course
 
