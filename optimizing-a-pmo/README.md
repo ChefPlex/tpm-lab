@@ -10,9 +10,12 @@ What do you do first, second and third? What do you do in the first 30, 60, 90, 
 
 The PMO is part of how the company runs its projects, programs and portfolios. That is decided, and it does not have to prove it should exist. What has to be examined is how this one is working: where it supports the business and where it does not. When a PMO falls short, the cause is usually in how it was put in place: communication, standards, implementation, management, or several of these at once. This work finds which ones, and addresses them. That takes time. Most of it lands over the first year, not the first month.
 
+**Start with Finance.** If the CFO and Finance do not trust the project managers, the program managers or the engineers to spend money well and deliver what they said, every request for funding, people or time becomes a negotiation, and that distrust blocks everything else. It is common, and it often goes unresolved for years. That is why so much here is about money: a net present value on everything in flight, a money ledger Finance agrees and checks every quarter, budget against plan for the largest programs, and Finance's data protected before anything is stopped. The aim is numbers Finance trusts because Finance helped define them.
+
 It has worked when:
 
 - **The business runs better.** Costs come down, obstacles are removed, and work finishes on time, sometimes sooner, so the company makes money.
+- **Finance trusts the numbers,** and funding decisions stop being a fight.
 - **The project and program managers like the work they do.**
 - **The engineers value their program managers.**
 - **Management values all of them.**
