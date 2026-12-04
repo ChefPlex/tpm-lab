@@ -2,9 +2,9 @@
 
 **Status:** 🚧 In progress. Researched October 2026 and checked by an adversarial review. Labels: **documented** means read in the company's or author's own text; **reported** means a credible secondhand account; **folklore** means widely repeated with no primary source found.
 
-## The largest gap
+## Where the research is thin
 
-No source found shows that program offices, in any form, improve delivery. PMO research describes structures and survey correlations, not results, and no published case found describes an existing PMO, with low partner trust, that a new leader rebuilt. Treat everything below as design input for an experiment.
+Published PMO research describes how offices are structured more than which design produces which result, and no published case found describes a new leader rebuilding an existing PMO with low partner trust. So the research below informs the design, and the pilots and the money ledger show which choices work in this company.
 
 ## Amazon
 
