@@ -14,7 +14,7 @@ I found no strong published evidence, either way, on whether program offices imp
 
 | File | What it is |
 |:---|:---|
-| [First Principles](first-principles.md) | Why a PMO exists, the three constraints, reading red, amber and green, NPV for everything in flight, and re-baselining with a learning margin |
+| [First Principles](first-principles.md) | Why a PMO exists, the three constraints, reading red, yellow and green, NPV for everything in flight, and re-baselining with a learning margin |
 | [The PMO Charter](pmo-charter.md) | A fill-in charter for the PMO itself: services, what it will not do, the lever, the money ledger, the RACI and when to change course |
 | [A Charter in One Conversation](charter-in-a-conversation.md) | The questions to ask on a recorded call, and the prompt that turns the transcript into a first-draft charter, for new work or a re-baseline |
 | [Net Present Value, Step by Step](npv-method.md) | The method a project or program manager follows to value work in flight: sunk costs out, three cases, the cost of stopping, a worked example and a decision rule |
@@ -29,7 +29,7 @@ I found no strong published evidence, either way, on whether program offices imp
 
 ## The model in one paragraph
 
-Contract with the sponsor first. Check which data Finance and audit take from the PMO before stopping anything. Name one hard lever and a money ledger in a written charter. Keep the dashboard but change what drives the colour. Stop work visibly before adding any. Run two pilots with criteria for stopping at month six. Hold every ritual to one test, a tool that people use and that someone inspects, and give it an expiry date. Treat team delivery metrics as trends, never targets, and hold the PMO itself to targets, money included.
+Start with why the PMO exists: an executive delegated risk oversight to it. Recover that original mandate, and name the gap between what the office was set up to own and what it owns today. Write the closed gap into the PMO's own charter, with one hard lever and a money ledger, and have the sponsor sign it. Read every request as scope, time and cost, and start with time. Read red, yellow and green as a pattern over time, but only after checking that the colours match the data and that everyone uses the same thresholds. Put a net present value on everything in flight, as one input beside strategic fit and risk, and visibly stop what does not earn its place before adding anything new. Re-baseline once, with a 10 to 20 percent learning margin held outside the baseline. In the first 30 days, load everything the PMO already holds into an AI knowledge base, so the diagnosis starts from the record. Then prove the changes: check which data Finance and audit take from the PMO before stopping anything, run two pilots with criteria for stopping at month six, give every ritual an owner and an expiry date, treat team delivery metrics as trends and never targets, and hold the PMO itself to targets, money included.
 
 ## Related
 
