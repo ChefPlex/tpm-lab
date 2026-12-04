@@ -17,8 +17,14 @@ It has worked when:
 - **The business runs better.** Costs come down, obstacles are removed, and work finishes on time, sometimes sooner, so the company makes money.
 - **Finance trusts the numbers,** and funding decisions stop being a fight.
 - **The project and program managers like the work they do.**
-- **The engineers value their program managers.**
-- **Management values all of them.**
+- **The engineers trust and like working with their program managers.**
+- **Management trusts and likes working with all of them.**
+
+That is the whole point. When people are reasonably happy working together, the work gets done, and done efficiently. Everyone feels good about it, so the next time they are better at it, and it gets done faster again. A good PMO builds that kind of organization in three ways:
+
+- **Standards it holds people to,** so work is run and reported the same way everywhere.
+- **Standards it gives people,** templates and examples, so nobody starts from scratch.
+- **Support that makes its people better** project and program managers, in the context of the teams they work with.
 
 The pilots, the money ledger and the measures in this folder are how we see which of these is happening, and where to fix next.
 
