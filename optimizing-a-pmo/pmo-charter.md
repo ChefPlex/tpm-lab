@@ -35,6 +35,7 @@ Keep it to four pages, no longer than the charters the PMO asks programs to writ
 |:---|:---|:---|
 | *Portfolio inventory, scoring and stop or start recommendations* | *Sponsor and governing body* | *Portfolio* |
 | *Cross-program dependency and decision forum* | *Program managers* | *Program* |
+| *Cross-program risk and budget review* | *Sponsor and program managers* | *Portfolio* |
 | *Blocker removal within two working days* | *Project managers and engineering leads* | *Project* |
 | *One standard status format* | *Everyone* | *All* |
 
@@ -67,7 +68,7 @@ Keep it to four pages, no longer than the charters the PMO asks programs to writ
 | *Weekly delivery review* | *Decisions on blocked work* | *[name]* | *[date]* |
 | *Monthly portfolio review* | *Stop, start, rebalance* | *[name]* | *[date]* |
 
-**Reporting.** Red, amber and green are defined once, for every program. See the [Program Status Reporting Framework](https://github.com/ChefPlex/program-reporting-frameworks/blob/main/program-status-reporting-framework.md).
+**Reporting.** Red, yellow and green are defined once, for every program. See the [Program Status Reporting Framework](https://github.com/ChefPlex/program-reporting-frameworks/blob/main/program-status-reporting-framework.md).
 
 **Milestones for the office.** For an improvement plan, the [90-day playbook](playbook.md): stop list done, one major program unblocked, this charter signed. Then months 4 to 12.
 

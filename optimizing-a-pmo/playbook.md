@@ -6,7 +6,7 @@ An inherited PMO is not a greenfield design. The sponsor may want more control, 
 
 ## By day 90, three deliverables
 
-1. **The stop list, done.** Reports and meetings the PMO no longer runs, stopped in practice and not only announced.
+1. **The stop list, done.** Reports and meetings the PMO no longer runs, and the first work stopped or merged after the inventory is scored. Stopped in practice, not only announced.
 2. **One major program visibly unblocked,** with the decision it was waiting on.
 3. **A signed charter** with one hard lever, a money ledger, the governance tiers and the criteria for changing course on this improvement plan itself.
 
@@ -15,6 +15,8 @@ Everything else waits until months 4 to 9. While trust is still being built, ele
 ## Weeks 1 and 2: contract and protect
 
 **Contract with the sponsor.** In the sponsor's own words: what problem are they paying to fix, and what would they see in six months? If the answer is more control, lead with the parts of the model that serve control: dependency records, a decision log, a gate on the riskiest work. Write the agreed outcome into the charter. If two sponsors disagree, settle it with them before talking to the teams.
+
+**Recover the original mandate.** Find out what the PMO was set up to own, from its first charter, the sponsor who created it, or the knowledge base below. Then ask what it is able to own today, against each of the [six reasons a PMO exists](first-principles.md#why-a-pmo-exists). The gap between the two is the work to do, and it goes into the charter.
 
 **Check the data dependencies.** Ask Finance which data it takes from the PMO today (budget tracking, time data used to capitalize software work). Ask internal audit and security which PMO artifacts count as control evidence. Nothing gets stopped until you know.
 
@@ -25,15 +27,18 @@ Everything else waits until months 4 to 9. While trust is still being built, ele
 ## Weeks 3 to 6: diagnose
 
 - **Ask the knowledge base before asking people.** Bring what it found into the interviews, so the conversations confirm or correct it instead of starting from zero.
+- **Start with time.** Measure first how much work finishes on its agreed dates. When teams want more from a PMO, time is the likeliest cause ([the three constraints](first-principles.md#the-three-constraints)).
 - **Separate conversations** with the PMO staff, engineering leaders, product leaders, security and finance. Ask each the same questions: What do you think we are doing? What do you see us doing day to day? What are we supposed to be doing? Where does it break: people, time, money or communication? What would you stop tomorrow? What would you miss?
 - **Find which kind of trust needs work** for each group. Is the concern about ability (late, inaccurate or slow information), benevolence (accurate, but costly to them), or integrity (reports that do not match what they see, or oversight that feels like checking up on them)? The repair is different for each.
-- **Inventory** every report and recurring meeting the PMO owns, with the hours it costs.
+- **Inventory the work.** Every portfolio, program and project in flight, with its owner, its tier and whether it has a current charter. Where the charter is missing or stale, [one recorded conversation](charter-in-a-conversation.md) produces a first draft.
+- **Inventory the reports and meetings** the PMO owns, with the hours each one costs.
 - **Sample the tracker data** on the biggest programs, for example 50 items each, and measure its error rate before any of it feeds a dashboard.
 - **Map who relies on what the PMO does today.** Some managers use its status as their upward report. Some executives value their steering committees. Plan what replaces each one before anything stops.
 
 ## Weeks 7 to 13: act
 
-- **Execute the stop list,** after the data check.
+- **Score the inventory of work,** with [net present value](first-principles.md#net-present-value-for-everything-in-flight) as one input beside strategic fit and risk, and make the first decisions to stop or merge work.
+- **Execute the stop list,** reports, meetings and work, after the data check.
 - **Unblock one major program** and make the decision it needed visible.
 - **Sign the charter:** mission, what the PMO does and does not do, the tiers, the lever, the money ledger, when to change course, and the date it gets reviewed.
 
@@ -47,10 +52,10 @@ Everything else waits until months 4 to 9. While trust is still being built, ele
 
 ## Months 4 to 12
 
-- **Months 4 to 6:** two pilots under the new model, each with stated criteria for stopping. Governance tiers live. Correction-of-error reviews on misses. The new dashboard runs beside the old one.
+- **Months 4 to 6:** [re-baseline](first-principles.md#re-baseline-once-with-a-learning-margin) everything in flight, once, with a 10 to 20 percent learning margin held outside the baseline and a date to end the learning period. Two pilots under the new model, each with stated criteria for stopping. Governance tiers live. The risk and budget review starts in the portfolio review. Correction-of-error reviews on misses. The new dashboard runs beside the old one.
 - **Month 6:** review with the sponsor of when to change course. Continue, change course, or stop.
 - **Months 6 to 9:** retire the old dashboard. Finish the people plan. First quarterly note to leadership on the three systemic causes slowing the portfolio, with the evidence and the decision each one needs.
-- **Months 9 to 12:** review the money ledger with Finance. Forecast in ranges where the data allows it. Retire the first mechanisms whose cost is now higher than their value. Measure how often teams ask for a TPM on their own initiative.
+- **Months 9 to 12:** review the money ledger with Finance. End the learning period: replace the flat margin with forecast ranges drawn from each team's own history. Retire the first mechanisms whose cost is now higher than their value. Measure how often teams ask for a TPM on their own initiative.
 - **Year two:** make the changes permanent. Keep the charter current and the sponsor close. A change of sponsor resets the clock. When the changes run as normal operations, close the improvement plan with the sponsor: what was delivered against the charter, what moved to a permanent owner, and the lessons for the next change.
 
 ## When to change course
