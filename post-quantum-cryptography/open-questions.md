@@ -16,6 +16,8 @@
 | S8 | When does a validated OpenSSL provider include ML-KEM and ML-DSA? | Many FIPS-scoped services run on it | CMVP modules-in-process list | Quarterly |
 | S9 | Are FN-DSA (FIPS 206) and HQC drafts published? | Smaller signatures; a backup KEM | CSRC FIPS list | Quarterly |
 | S10 | What did the 2022 CNSA 2.0 per-category timeline say, and is it still current? | Some vendors still quote 2033 dates from it | The archived NSA advisory | Once |
+| S12 | Which cryptography is affected by the AI-found discoveries the US government reported on 2026-12-02, and does it include any of the replacement algorithms? | Decides whether the first cohort changes, and whether a replacement algorithm is itself at risk | A NIST, NSA or CISA advisory that names algorithms; the issuers' pages in [sources.md](sources.md) section 3 | Weekly until named |
+| S13 | Have the October rows (S1 to S10) changed? | Every status row was checked on 12 October 2026 and is due for its quarterly recheck | Each row's own source | By 2027-01-12 |
 | S11 | What does OMB M-26-15 mean by "Symmetric-key-based protocols should also be avoided" (Appendix A)? | It contradicts the memo's own algorithm list and NSA's guidance | Quote it as written; watch for an errata or FAQ | When seen |
 
 ## Engineering questions a lab can answer
@@ -40,3 +42,5 @@ These cannot be researched. In this lab they get synthetic answers, clearly labe
 | C4 | Which customers pin certificates, run old clients, or bring their own keys? |
 | C5 | Is the company a federal contractor, a FedRAMP provider, or a supplier to national security systems? Each changes the deadlines. |
 | C6 | Which shared teams (PKI, HSM, mesh, SRE) are already at capacity? |
+| C7 | What does doing nothing cost, in Finance's terms: exposure of long-lived data, contracts and regulated customers that will require the change, and the cost of migrating later under a deadline? |
+| C8 | How long would it take today to replace an algorithm across the highest-risk systems and prove it worked? The headline question; estimated at day 30, measured at day 90 |

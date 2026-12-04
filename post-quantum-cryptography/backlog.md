@@ -12,7 +12,7 @@
 | 1b | P0 | **Risk tiers and risk register** | ✅ First draft: [risk-register.md](risk-register.md). Exposure tiers T1 to T4 by decision table, a delivery register v0 of 11 rows, synthetic exposure examples. Next: reviewed, and wired to the scorecards (item 8) | Items 0 and 1 |
 | 2 | P0 | **Weeks 5 to 13 of the 90-day plan in full** | Each week has objective, meetings, tasks, outputs, done-when, decision and blocker trigger, like weeks 1 to 4 | Charter draft |
 | 3 | P0 | **Trust-boundary diagram for one data path** | A Mermaid diagram that renders on GitHub, every hop labelled with protocol, function, owner and evidence state | Item 1 |
-| 4 | P1 | **Five architecture decision records** | Hybrid TLS profile; central mesh versus app-by-app; separate signature track; HSM upgrade versus replace; fallback and exception sunset. Each with options, evidence, decision owner, revisit trigger | [sources.md](sources.md) |
+| 4 | P1 | **Six architecture decision records** | Hybrid TLS profile; central mesh versus app-by-app; separate signature track; HSM upgrade versus replace; fallback and exception sunset; a sidecar proxy for legacy and ownerless services. Each with options, evidence, decision owner, revisit trigger | [sources.md](sources.md) |
 | 5 | P1 | **Capacity and bottleneck model** | The PKI, HSM and mesh teams named with capacity; one example where adding people does not move the date | Item 1 |
 | 6 | P1 | **Hybrid TLS lab test plan** | Advertised versus negotiated group, fallback, middlebox and size cases, success and stop rules. Marked "specification, not run" until it is run | Item 4 |
 | 7 | P1 | **Exception and rollback policy** | Exception fields, expiry, approver by risk tier; one denied example; rollback opens an exception automatically | Charter |
@@ -22,7 +22,11 @@
 | 11 | P1 | **Working group charter with named owners** | One page: each engineering domain (edge, mesh, data, identity, PKI and HSM, client SDKs), plus GRC, Legal and procurement, has one named owner and a deputy; what the group decides versus escalates; how a member is replaced | Charter |
 | 12 | P1 | **Decision framework for engineering teams** | A one-page guide a team uses without the TPM: is my path covered by a platform default, a library upgrade, or a team change; when do I need an exception; who approves. Tested by walking the four synthetic exposure rows through it | Items 1b and 4 |
 | 13 | P1 | **Test and release dependency map** | For each cohort: which platform release a team must wait for, the canary order across teams, shared test environments, and the rollback path. Shows where two teams' releases must land together | Items 5 and 6 |
-| 14 | P2 | **Executive dashboard mock** | The monthly view in [risk-register.md](risk-register.md), drawn with synthetic numbers: T1 paths observed protected on every hop, exceptions expiring, delivery risks needing a decision, conditionals, unknowns | Items 1b and 8 |
+| 14 | P2 | **Executive dashboard mock** | The monthly view in [risk-register.md](risk-register.md), drawn with synthetic numbers: the headline change lead time, T1 paths observed protected on every hop, exceptions expiring, delivery risks needing a decision, conditionals, unknowns. Built self-serve on the knowledge base | Items 1b and 8 |
+| 15 | P0 | **The headline question, estimated** | A method and a synthetic first answer to "how long to replace an algorithm across the highest-risk systems and prove it worked", as a range with its assumptions, for the day-30 gate | Items 0 and 1a |
+| 16 | P1 | **Cost-of-doing-nothing case and money ledger** | One page agreed with a (synthetic) Finance partner: exposure, contract and regulatory drivers, the cost of migrating late; ledger lines with sources | Charter section 7 |
+| 17 | P1 | **Customer change management plan** | Who is told what and when, how customers find what they must change, the agreement step before a date, and the escalation path; tested on synthetic exposure row E4 | Item 10 |
+| 18 | P1 | **Day-90 readout in four groups** | The pilot's results sorted into can do now, needs a solution design, waiting on a vendor and ownership unclear, each with its ask of leadership | Items 6 and 13 |
 
 Later: multiyear roadmap with the two tracks drawn separately, business case with base, accelerated and constrained scenarios, tabletop exercises, steering pack, handoff to permanent operations.
 
@@ -30,6 +34,7 @@ Later: multiyear roadmap with the two tracks drawn separately, business case wit
 
 | Date | What changed |
 |:---|:---|
+| 2026-12-03 | After the US government and industry statements of 2026-12-02: AI-found cryptanalysis added to the threat model and sources; crypto agility made the headline measure (the one question: how long to replace an algorithm across the highest-risk systems and prove it worked); cohorts by management chain and new, current and legacy; a sidecar proxy decision for legacy services; the four-group day-90 readout; Finance, procurement, test, release and customer communications in the room; the cost-of-doing-nothing case and money ledger; an AI knowledge base in week 1; customer change management as a workstream; two challenge gates; risks D12 to D14; items 15 to 18. |
 | 2026-11-09 | Added item 1b, risk tiers and the risk register (first draft), and items 11 to 14: working group charter, decision framework for teams, test and release dependency map, executive dashboard mock. Item 10 now covers partners as well as suppliers. Symmetric ciphers and hashing are now named in scope for the inventory. |
 | 2026-10-16 | Added item 1a, discovery of what cryptography exists today. Week 3 already plans the sources; nothing in the backlog ran them or produced the baseline. |
 | 2026-10-16 | Added item 0, scope by network zone: a path is only as protected as its weakest network, and internal, internet and customer networks move at different speeds with different levels of control. |
