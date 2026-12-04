@@ -61,7 +61,7 @@ The closest established method is Critical Chain buffer management. Its "fever c
 
 ## Net present value for everything in flight
 
-While improving the PMO, put a net present value on every current portfolio, program and project. The point is to give each one a fair, comparable case for continuing.
+While improving the PMO, put a net present value on every current portfolio, program and project. The point is to give each one a fair, comparable case for continuing, in Finance's own terms. Where Finance does not trust the PMO, the project managers or the engineers to spend money well, every funding decision stalls. A value Finance can check, built on assumptions Finance agreed, is how that trust is rebuilt.
 
 PMI's portfolio standard frames this step as a review of the "inventory of work": work that is not aligned with strategy, or is unlikely to deliver its intended value, is closed. Its tool is a weighted scoring model, with return on investment as a measure, and it never names NPV. So use NPV as one input to a scoring model, beside strategic fit and risk, not as the only test. The [step-by-step method](npv-method.md) shows the people who own the work how to produce it.
 

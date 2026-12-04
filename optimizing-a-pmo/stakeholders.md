@@ -17,7 +17,7 @@ So the improvement is judged by stakeholders, not by the PMO. The research agree
 | **Executive sponsor** (CTO, CIO) | Risk across the portfolio seen and managed before it reaches them; decisions brought to them ready to make | Fewer surprises; the decisions they make are the ones only they can make |
 | **Business and product leaders** | Their priorities delivered when promised; clear trade-offs when everything cannot be done | Dates hold; when they do not, they hear early, with options |
 | **Engineering leaders** | Blockers cleared, dependencies brokered, reporting that takes less of their time | Their teams spend more time building and less time reporting |
-| **Finance** | Reliable spend, capitalization and forecast data | The numbers reconcile; the money ledger shows capacity freed and spend avoided |
+| **Finance** | Reliable spend, capitalization and forecast data, and a reason to trust the people asking for money | The numbers reconcile; the money ledger shows capacity freed and spend avoided; funding requests arrive with a net present value Finance helped define, and stop being a negotiation |
 | **Security, risk, audit and compliance** | Their obligations scheduled and evidenced, not discovered late | Required work lands on time, with evidence that holds up |
 | **Operations** | Working handovers, with someone owning each benefit | Nothing goes live that operations cannot run |
 | **The PMO's own people** | A clear mandate and work that is respected | They can say what the business gets from them, and the business agrees |
