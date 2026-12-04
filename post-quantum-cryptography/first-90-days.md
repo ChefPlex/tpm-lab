@@ -1,6 +1,6 @@
 # The First 90 Days
 
-**Status:** 🚧 Draft, October 2026. Weeks 1 to 4 are written out in full; weeks 5 to 13 are an outline to be filled in as the research and the charter settle.
+**Status:** 🚧 Draft, October 2026, updated 3 December 2026. Weeks 1 to 4 are written out in full; weeks 5 to 13 are an outline to be filled in as the research and the charter settle.
 
 The enterprise is fictional: **Meridian Cloud Systems**, a global multi-tenant SaaS company on two public clouds, with a few hundred services, more than 100 engineering teams, a service mesh, cloud key management, HSM-backed root keys and its own private certificate authorities. Every name, number and decision in this file is a **synthetic example**. Where a decision is marked "simulated", nobody approved anything; the file shows what the decision would need.
 
@@ -30,6 +30,11 @@ Roles, not people. One person can hold more than one role in a smaller company.
 | SRE lead | Pilot safety, change gates, rollback |
 | GRC lead | Which rules apply, risk acceptance, evidence |
 | Data and metrics engineer | Inventory model, discovery automation, the dashboard |
+| Finance partner | The cost-of-doing-nothing case, the money ledger, staged funding |
+| Procurement lead | Supplier terms, HSM and appliance purchases, supplier dates in contracts |
+| Test lead | The hybrid TLS lab plan, compatibility testing, older clients |
+| Release manager | Canary order across teams, release windows, the rollback rehearsal |
+| Customer communications lead | Telling customers and partners what changes and when, and getting their agreement |
 
 ## Weeks 1 to 4: understand and organize
 
@@ -41,8 +46,10 @@ Roles, not people. One person can hold more than one role in a smaller company.
   - Write the one-page case for action: harvest now, decrypt later for long-lived data; the standards that now exist; why waiting raises the cost.
   - Draft decision rights: who approves an algorithm profile, a scope change, a risk exception, a production rollout.
   - Collect what already exists: service catalog, CMDB export, certificate authority inventory, HSM and KMS inventory, mesh configuration, prior TLS and encryption program records.
+  - **Load it into an AI knowledge base** that cites its sources, as in [The PMO Knowledge Base](../optimizing-a-pmo/knowledge-base.md): the records above, earlier encryption program status reports and post-mortems, supplier answers, and later the CBOM scans. Ask it first what the last encryption program found, which services had no owner, and which suppliers missed their dates. Every answer is a lead to check, not a finding. Record it in the AI use register.
   - Start the standards baseline from [sources.md](sources.md): what is final, what is draft, what applies to us.
-- **Outputs:** case-for-action draft; decision-rights table; list of existing evidence sources with an owner for each.
+  - Meet Finance: agree the cost-of-doing-nothing case and the money ledger lines ([charter](charter.md) section 7).
+- **Outputs:** case-for-action draft; decision-rights table; list of existing evidence sources with an owner for each; a working knowledge base; the money ledger draft.
 - **Done when:** the sponsor has read the case for action and named a co-sponsor in platform engineering.
 - **Decision needed:** program sponsor and co-sponsor confirmed (simulated).
 - **Blocker trigger:** no platform co-sponsor by Friday. Escalate to the CISO: without platform ownership there is no paved road and the program becomes 100 separate migrations.
@@ -91,7 +98,7 @@ Roles, not people. One person can hold more than one role in a smaller company.
 
 ### Day-30 gate
 
-Review-ready charter, initial threat and risk model, discovery plan with owners, ownership model, operating cadence, pilot shortlist. **Report what is unknown as plainly as what is known.** If the sign-off is simulated, the gate record says so.
+Review-ready charter, initial threat and risk model, discovery plan with owners, ownership model, operating cadence, pilot shortlist, and **a first estimate, as a range, of the headline question:** how long it would take to replace an algorithm across the highest-risk systems and prove it worked. **Report what is unknown as plainly as what is known.** If the sign-off is simulated, the gate record says so.
 
 ## Weeks 5 to 13: outline
 
@@ -101,13 +108,24 @@ Review-ready charter, initial threat and risk model, discovery plan with owners,
 | 6 | Hybrid TLS test design | Lab test specification: advertised versus negotiated group, failure and fallback cases |
 | 7 | PKI, HSM and signing | Capability check per HSM and CA; ceremony and recovery requirements; rollback design |
 | 8 | Lab rehearsal | Pilot results where actually run, or a test specification marked "not run" |
-| **Day-60 gate** | | Reference architecture, draft profiles, pilot plan, dependency and capacity model v1 |
-| 9 | Workstreams and owners | Workstream charters with an engineering owner and a TPM each; the ownerless-service plan |
+| **Day-60 gate** | | Reference architecture, draft profiles, pilot plan, dependency and capacity model v1; the architect's challenge of the design, logged |
+| 9 | Workstreams, cohorts and owners | Workstream charters with an engineering owner and a TPM each. Teams grouped **by management chain**, and their services **by new, current and legacy**, so each group runs as its own parallel workstream instead of 100 separate conversations. The ownerless-service plan, including a **sidecar proxy** option for legacy services nobody can change |
 | 10 | Capacity and money | Bottleneck model; base, accelerated and constrained scenarios; the priority-displacement agreement |
 | 11 | Rollout safety | Pilot rollout and rollback protocol; exception workflow; supplier escalation |
 | 12 | Measurement | Scorecard, denominator policy, executive readout draft |
-| 13 | Steering checkpoint | Decision package: scope, policy, funding, pilot authority, next 2 to 4 quarters (simulated) |
-| **Day-90 gate** | | 12 to 18 month plan, multiyear milestones, dependency map, capacity and budget assumptions, risk baseline, decision package |
+| 13 | Steering checkpoint | The engineering managers' challenge of the capacity plan, logged. Decision package: scope, policy, funding, pilot authority, next 2 to 4 quarters (simulated) |
+| **Day-90 gate** | | 12 to 18 month plan, multiyear milestones, dependency map, capacity and budget assumptions agreed with Finance, risk baseline, decision package, and **the headline question measured on a rehearsal** |
+
+### The day-90 readout: what the pilot showed
+
+Bring the pilot results to leadership to drive priority, funding, people and timing, sorted into four groups. Each group asks leadership for something different:
+
+| Group | What it means | What leadership is asked for |
+|:---|:---|:---|
+| **Can do now** | A platform default or library upgrade covers it, proven on the pilot path | Priority in the teams' plans, and the displacement agreement |
+| **Needs a solution design** | No paved road yet: custom TLS, legacy services, gateways that open a second connection | Architect time, and a decision on patterns such as a sidecar proxy |
+| **Waiting on a vendor** | The fix depends on a supplier's release or validation | Procurement pressure, and a supported version with a date in the plan |
+| **Ownership unclear** | Nobody can say who can make the change | An owner, named by the engineering VP, before remediation starts |
 
 ## What usually goes wrong in the first 90 days
 

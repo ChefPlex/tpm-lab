@@ -6,6 +6,8 @@
 
 **Confidentiality can move now. Authentication cannot, yet.** Hybrid post-quantum key exchange for TLS 1.3 is a published standard, and the major browsers, OpenSSL, Go and AWS already use it by default (fact). Post-quantum certificates for TLS server authentication are still drafts, and the browsers' own roadmap has no dates (fact). So the program runs as two tracks with two definitions of done: move confidentiality where the products are ready, and get the certificate, signing and identity estate ready for a change the ecosystem has not finished (recommendation).
 
+**And since 2 December 2026, the threat is not only quantum.** The US government says AI companies have disclosed discoveries affecting "some cryptography currently in use", while assessing no immediate and widespread threat (fact). That makes crypto agility, how fast an algorithm can be replaced and proven replaced, the program's headline measure (recommendation; see the [threat model](#the-threat-model-kept-apart-on-purpose)).
+
 **This is an inventory program before it is a cryptography program.** The algorithm swap is the easy part where a library or proxy does it. The hard part is the same as every encryption program: finding what is in use, on which hop, owned by whom, and proving it changed (inference, from the encryption programs linked below).
 
 ## What is ready, and for what
@@ -21,13 +23,19 @@
 
 ## The threat model, kept apart on purpose
 
-Three different risks hide behind "quantum risk". They have different deadlines and different fixes, and one blended score would hide that.
+**Updated 3 December 2026: a quantum computer is no longer the only driver.** On 2 December the US government (ONCD, NSA and CISA) said AI companies "have disclosed discoveries that impact the security of some cryptography currently in use", while assessing that this is not "an immediate and widespread threat" (fact, [sources.md](sources.md) section 3). It did not say which cryptography. Nine technology companies backed the call to move to NIST's post-quantum standards "as soon as possible" the same day (fact). Two things follow (inference):
+
+- **The arrival date is now uncertain in two ways,** not one. The planning rule below still ranks work, but "the time until today's keys can be broken" may be shorter than a quantum forecast alone suggests, for some algorithms.
+- **Crypto agility moves from the lasting result to the first one.** If AI-found weaknesses can affect classical algorithms, they may one day affect a replacement too. The ability to change an algorithm quickly, and prove it changed, matters as much as which algorithm is chosen.
+
+Three different risks hide behind "quantum risk". They have different deadlines and different fixes, and one blended score would hide that. A fourth sits beside them now:
 
 | Risk | What an attacker does | When it matters | What fixes it | Track |
 |:---|:---|:---|:---|:---|
 | **Harvest now, decrypt later** | Records encrypted traffic today; decrypts it once a large enough quantum computer exists | **Today**, for any data that must stay secret longer than the time to such a machine | Post-quantum or hybrid key establishment on **every** hop the data crosses | A |
 | **Future impersonation** | Forges a certificate or signature to pose as a server or service | Only once such a machine exists; it cannot be done retroactively to a past session | Post-quantum authentication: certificates, PKI, relying parties | B |
 | **Long-lived signed evidence** | Forges a signature on old software, firmware or documents that are still trusted years later | For anything verified long after it was signed: firmware, release artifacts, roots of trust | Post-quantum or hash-based signing, timestamps, a plan for verifying old signatures | B |
+| **AI-found cryptanalysis** (added 2026-12-03) | Uses a mathematical weakness found with AI to break or weaken an algorithm in use, with no quantum computer | Unknown; the government's current assessment is "not … immediate and widespread" | The same migration, plus crypto agility: the ability to replace any algorithm quickly and prove it changed | A and B, and the agility outcome |
 
 **Forward secrecy does not help here** (inference). Ephemeral elliptic-curve keys protect past sessions against a stolen server key. They do not protect a recorded session against an attacker who can break the elliptic-curve exchange itself, which is exactly what a large quantum computer would do.
 
