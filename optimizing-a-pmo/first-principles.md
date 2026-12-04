@@ -8,21 +8,22 @@ To improve a PMO, you need two things first: why it was created, and where its s
 
 **Who.** A CTO or CIO with more programs, projects and portfolios than one person can follow, and more program, project and portfolio managers than one leader can manage directly.
 
-**What.** The executive hands that work to an office. PMI's lexicon describes a PMO as an entity tasked with "centralizing activities related to the management of portfolios, programs, and/or projects." It is the bridge between the company's strategy and the work that delivers it, and it does that job in five parts:
+**What.** The executive hands that work to an office. PMI's lexicon describes a PMO as an entity tasked with "centralizing activities related to the management of portfolios, programs, and/or projects." It is the bridge between the company's strategy and the work that delivers it, and it does that job in six parts:
 
 - **Strategic alignment.** Every portfolio, program and project supports the company's goals, rather than running in its own silo.
 - **Standardization.** Repeatable methods, shared templates and common tools, so work is delivered the same way and can be read the same way.
 - **Resource optimization.** People, money and technology tracked across all of the work, so no team becomes a bottleneck and none is over-allocated.
-- **Transparency and reporting.** Leadership sees the health of every program in one format, with the measures and the budget behind it.
-- **Risk oversight.** Seeing and managing risk across all of the work, before it lands on the executive's desk.
+- **Transparency and reporting.** Leadership sees the health, measures, budget and timeline of every program in one format.
+- **Risk and cost management.** Roadblocks found early, budgets kept on track, and a record of how past problems were solved, so the next team does not start from zero. The [knowledge base](knowledge-base.md) is that record.
+- **Coaching and mentoring.** Project and program managers grow through training, guidance and shared practice, which also keeps them. See [Project, Program and Portfolio](three-levels.md) and [Heard, and Followed Through](heard-and-followed-through.md).
 
-**Why.** It is a delegation of oversight. The executive cannot watch alignment, capacity, health and risk across every program alone, so an office does that work for them. For risk in particular, it is easy to call this a risk transfer, but PMI uses "transference" for "shifting the impact of a threat to a third party," such as an insurer or a contractor. When ownership moves inside an organization, PMI's term is escalation, and escalation moves risk up, not down. Handing oversight down to a PMO is delegation. The executive is still accountable. What the PMO takes on is the work: keeping the work aligned, seeing where capacity is short, reporting the same way every time, and getting risk managed early.
+**Why.** It is a delegation of oversight. The executive cannot watch alignment, capacity, health, risk and cost across every program alone, or grow every manager running it, so an office does that work for them. For risk in particular, it is easy to call this a risk transfer, but PMI uses "transference" for "shifting the impact of a threat to a third party," such as an insurer or a contractor. When ownership moves inside an organization, PMI's term is escalation, and escalation moves risk up, not down. Handing oversight down to a PMO is delegation. The executive is still accountable. What the PMO takes on is the work: keeping the work aligned, seeing where capacity is short, reporting the same way every time, getting risk and cost managed early, and developing its own people.
 
 **When and where.** Usually when the portfolio outgrows one leader's attention, and usually inside the technology organization the executive runs.
 
-**How.** Through common methods and reporting, a view of capacity across all of the work, common risk management, and a seat at the table where work is started, stopped and funded.
+**How.** Through common methods and reporting, a view of capacity across all of the work, common risk and cost management, a practice that develops its managers, and a seat at the table where work is started, stopped and funded.
 
-Improvement starts by recovering that original mandate. An inherited PMO usually still does some of the five well and has drifted from others. For each one, ask what the PMO was set up to own, then ask what it is able to own today. The gap between the two is the work to do. The people who confirm whether it closed are the PMO's [stakeholders](stakeholders.md).
+Improvement starts by recovering that original mandate. An inherited PMO usually still does some of the six well and has drifted from others. For each one, ask what the PMO was set up to own, then ask what it is able to own today. The gap between the two is the work to do. The people who confirm whether it closed are the PMO's [stakeholders](stakeholders.md).
 
 ## The PMO needs its own charter
 
