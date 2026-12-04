@@ -23,6 +23,7 @@ I found no strong published evidence, either way, on whether program offices imp
 | [Heard, and Followed Through](heard-and-followed-through.md) | Making work better for the PMO's people and its stakeholders: the listening loop, support, communicating more than feels necessary, and showing people what came of what they said |
 | [Measuring a PMO](metrics.md) | The KPIs in seven groups, how to measure each, which carry targets and which stay as trends, and the sponsor's one-page scorecard |
 | [The 90-Day Playbook](playbook.md) | Three deliverables in 90 days, then months 4 to 12, with criteria for changing course on the improvement work itself |
+| [The PMO Knowledge Base](knowledge-base.md) | Loading everything the PMO already holds into an AI notebook or private LLM in the first 30 days: the tool, what goes in, the questions to ask, how to check the answers, and how it becomes the PMO's memory |
 | [Operating Model](operating-model.md) | The lever, the money ledger, governance tiers, dashboards and metrics, capacity, dependencies, decisions, mechanisms and people |
 | [What the Evidence Says](evidence.md) | What Amazon, eBay and others actually document, what is folklore, and the research gaps, with sources |
 
