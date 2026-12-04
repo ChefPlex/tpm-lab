@@ -72,6 +72,8 @@ The model has to pass its own test: for each mechanism it adds, it removes a mee
 
 Automate summaries of validated data only, and show the source of every number. A local productivity gain is not a system gain, so measure delivery for the whole system. Fix or retire a process that is not working before automating it.
 
+Start with what the PMO already holds. In the first 30 days, load its status reports, charters, decks and post-mortems into an AI notebook or private LLM that cites its sources, and use it as the PMO's memory from then on. See [The PMO Knowledge Base](knowledge-base.md).
+
 The PMO is also the natural owner of AI governance in delivery. It already holds the register, the gates and the portfolio view, so AI use fits the setup it runs rather than needing a new committee:
 
 - **An AI use register.** Every activity where AI does part of the work, with four fields: its tier, from human-only to AI-only ([AI Execution Tiers](https://github.com/ChefPlex/ai-automations/blob/main/frameworks/ai-execution-tiers.md)), a named owner, the tool, and the gate, meaning who can stop it.
