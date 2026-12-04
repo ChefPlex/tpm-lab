@@ -35,6 +35,7 @@ Meet internal audit and security in the first week. Regulated change still needs
 ## Dashboards and comparisons
 
 - **Keep one portfolio view with red, yellow and green.** Change what drives the colour: forecast against the team's own history, dependency age, decisions overdue, risks past their trigger date, and spend against budget. Read the colours as a pattern over time, as in [First Principles](first-principles.md#reading-red-yellow-and-green). Run it beside the old dashboard for a quarter before retiring the old one. If the dashboard goes first, the people who still need that information will rebuild it in their own spreadsheets, and the data splits.
+- **Make the portfolio view self-serve, built on the knowledge base.** With the status reports, charters, risks and decisions in the [knowledge base](knowledge-base.md), AI can build a view for almost any question: a dashboard for one portfolio, one partner group or one risk, or talking points for an executive before a review. Anyone who needs a view builds it themselves, from the same sources, instead of waiting on the PMO. This is how the reporting scales, and it gives each [stakeholder](stakeholders.md) the view it needs without a new report for each one. Every number still shows its source.
 - **Compare groups on forecast reliability, not output.** Does each group hit its own forecasts, and does its stated confidence come true about as often as it says? Ranking teams on output pushes them to optimize the ranking instead of the result.
 - **No targets on team delivery metrics.** Trends, owned by the teams, shown at team level. The full set of measures, and which carry targets, is in [Measuring a PMO](metrics.md).
 - **Check the data before it goes upward.** Sample the tracker data and publish the error rate before any automated status reaches leadership.
@@ -78,6 +79,8 @@ The model has to pass its own test: for each mechanism it adds, it removes a mee
 - Build a career ladder for the role from the start.
 
 ## AI in the PMO
+
+My view: any major function in a company that is not looking for ways to scale and work more efficiently with AI is a dead function, and a PMO is no exception. So the PMO uses AI deliberately, and calls out where it does: in the knowledge base, in the self-serve portfolio view, in drafting charters and status, and in each entry of the AI use register below.
 
 Automate summaries of validated data only, and show the source of every number. A local productivity gain is not a system gain, so measure delivery for the whole system. Fix or retire a process that is not working before automating it.
 
