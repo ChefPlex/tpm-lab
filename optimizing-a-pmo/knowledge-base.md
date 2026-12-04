@@ -79,7 +79,7 @@ The knowledge base does not end with the diagnosis. It becomes the PMO's memory,
 
 - **Initiating:** before a new charter is written, ask whether anyone has done this before and what happened.
 - **Planning:** pull the risks and dependencies that earlier, similar work ran into.
-- **Executing and monitoring:** new status reports go in as they are written, so the dashboard and the patterns stay current.
+- **Executing and monitoring:** new status reports go in as they are written, so the dashboard and the patterns stay current. The portfolio view becomes [self-serve](operating-model.md#dashboards-and-comparisons): anyone can ask for the view they need, from a dashboard for one portfolio to talking points for an executive, built from the same sources.
 - **Closing:** every closing report and lessons-learned review goes in, so the next team can find it.
 
 Give it a named owner and a refresh schedule, and record it in the [AI use register](operating-model.md#ai-in-the-pmo) like any other place where AI does part of the work. When it costs more to keep current than it returns, retire it.
