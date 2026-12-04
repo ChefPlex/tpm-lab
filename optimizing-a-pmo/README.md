@@ -6,9 +6,18 @@ You take over a PMO, and the business wants more value from it. That is rarely a
 
 What do you do first, second and third? What do you do in the first 30, 60, 90, 180 and 365 days?
 
-## How it proves itself
+## The question is the implementation
 
-The business has already decided it needs a PMO. The question is how to rebuild this one so its value is visible. So every change here is measured: two pilots with criteria for changing course, a money ledger Finance checks every quarter, and measures that someone outside the PMO confirms. Leaders on every side will trust results they can check more than a confident claim.
+The PMO is part of how the company runs its projects, programs and portfolios. That is decided, and it does not have to prove it should exist. What has to be examined is how this one is working: where it supports the business and where it does not. When a PMO falls short, the cause is usually in how it was put in place: communication, standards, implementation, management, or several of these at once. This work finds which ones, and addresses them. That takes time. Most of it lands over the first year, not the first month.
+
+It has worked when:
+
+- **The business runs better.** Costs come down, obstacles are removed, and work finishes on time, sometimes sooner, so the company makes money.
+- **The project and program managers like the work they do.**
+- **The engineers value their program managers.**
+- **Management values all of them.**
+
+The pilots, the money ledger and the measures in this folder are how we see which of these is happening, and where to fix next.
 
 ## What Is Here
 
