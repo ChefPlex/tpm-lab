@@ -6,9 +6,9 @@ You take over a PMO, and the business wants more value from it. That is rarely a
 
 What do you do first, second and third? What do you do in the first 30, 60, 90, 180 and 365 days?
 
-## Start with the honest part
+## How it proves itself
 
-I found no strong published evidence, either way, on whether program offices improve delivery. PMO research describes structures, not results. That is a gap in the research, not a verdict on the work. I also found no documented case of a new leader taking over a PMO and reshaping it with measured results. So this is a set of hypotheses, tested in pilots, with criteria for changing course. It is built that way on purpose: leaders on every side will trust an honest experiment more than a confident claim.
+The business has already decided it needs a PMO. The question is how to rebuild this one so its value is visible. So every change here is measured: two pilots with criteria for changing course, a money ledger Finance checks every quarter, and measures that someone outside the PMO confirms. Leaders on every side will trust results they can check more than a confident claim.
 
 ## What Is Here
 

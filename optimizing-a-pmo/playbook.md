@@ -79,8 +79,8 @@ At month six, change course if any of these is true:
 
 ## What to say
 
-**To the executive and the CFO:** "Here is what this office costs today, and here is the ledger I will report against every quarter: capacity we free by stopping or merging work, spend we avoid, and the cost of delay on our five biggest programs. Published research does not yet show that program offices in general improve delivery, so I am not asking you to take that on faith. I am asking for a charter with one lever and two pilots with criteria for stopping at month six."
+**To the executive and the CFO:** "Here is what this office costs today, and here is the ledger I will report against every quarter: capacity we free by stopping or merging work, spend we avoid, and the cost of delay on our five biggest programs. I am not asking you to take the value on faith. I am asking for a charter with one lever and two pilots with criteria for stopping at month six, so you see the return in numbers you trust."
 
-**To engineering:** "I cannot show you a study proving a PMO makes delivery faster, and I will not pretend to. So here is the test: for every artifact we add, we remove one, and we measure what it costs your teams. If a meeting we run does not end in a decision, we stop it. If you are stuck on something outside your team for a day, bring it to us."
+**To engineering:** "The PMO has to earn its place with your teams, not just with leadership. So here is the test: for every artifact we add, we remove one, and we measure what it costs your teams. If a meeting we run does not end in a decision, we stop it. If you are stuck on something outside your team for a day, bring it to us."
 
 **To the PMO staff:** "Some of what this team does today will stop. Systems can now do part of it, and some reports no longer change any decision. That is about how the work was set up, not about how well you did it. I will not tell you nothing changes. I will assess skills with HR against the new roles, publish those roles, and give each of you a real path. You will know what is being decided and by when."
