@@ -12,6 +12,15 @@ The PMO is part of how the company runs its projects, programs and portfolios. T
 
 **Start with Finance.** If the CFO and Finance do not trust the project managers, the program managers or the engineers to spend money well and deliver what they said, every request for funding, people or time becomes a negotiation, and that distrust blocks everything else. It is common, and it often goes unresolved for years. That is why so much here is about money: a net present value on everything in flight, a money ledger Finance agrees and checks every quarter, budget against plan for the largest programs, and Finance's data protected before anything is stopped. The aim is numbers Finance trusts because Finance helped define them.
 
+**It all comes down to trust.** Four kinds, running in every direction:
+
+- **The business trusts the program and project managers** to get the work done.
+- **The program and project managers trust the engineers** to get the work done.
+- **The engineers trust the program and project managers** to help them get it done, and to escalate whatever stands in the way.
+- **Senior management trusts the PMO** and its portfolio, program and project managers enough to breathe a sigh of relief and let go, instead of micromanaging.
+
+If the trust is there, everything else follows. Each of the results below is worth naming on its own, because each one is how the trust shows.
+
 It has worked when:
 
 - **The business runs better.** Costs come down, obstacles are removed, and work finishes on time, sometimes sooner, so the company makes money.
