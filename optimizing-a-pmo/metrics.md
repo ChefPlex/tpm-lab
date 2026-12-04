@@ -35,7 +35,10 @@ Agreed with Finance, reviewed every quarter. See [the money ledger](operating-mo
 | Stop decisions | Items stopped or merged each quarter, and the capacity it freed | Trend |
 | Capacity by layer | Share of capacity in run-the-business, regulatory, committed, discretionary and buffer | Trend, agreed with the sponsor |
 | Benefits realized | Benefits confirmed by their owners, against the charter | Trend |
-| Colour pattern | Share of programs that are mostly green, sometimes yellow; flag those always green or always yellow ([first principles](first-principles.md#reading-red-amber-and-green)) | Trend |
+| Colour pattern | Share of programs that are mostly green, sometimes yellow; flag those always green or always yellow ([first principles](first-principles.md#reading-red-yellow-and-green)); programs always green are candidates for capacity freed | Trend |
+| Risk raised before red | Share of programs that went red after the cause was already on their risk record | Target: rising |
+| Budget against plan | Tier 1 and 2 spend against the charter budget, and the forecast to completion, from Finance's numbers | Trend; any program forecast past its range goes to the portfolio review |
+| Cross-program risks | Risks open in two or more programs, with an owner, and how long each has been open | Trend |
 
 ## 3. Predictability
 
@@ -91,7 +94,7 @@ See [Stakeholders](stakeholders.md).
 
 ## The sponsor's one page
 
-Eight measures, one per line, every quarter. The rest stays with the PMO and the teams.
+Ten measures, one per line, every quarter. The rest stays with the PMO and the teams.
 
 | | Measure |
 |:---|:---|
@@ -103,10 +106,12 @@ Eight measures, one per line, every quarter. The rest stays with the PMO and the
 | 6 | Trust, by partner group |
 | 7 | The colour pattern across the portfolio |
 | 8 | Retention and growth of the PMO's own people |
+| 9 | Risk raised before red |
+| 10 | Budget against plan for tier 1 and 2 work |
 
 ## Getting started
 
 - **Take the baseline in weeks 3 to 6,** during the [diagnosis](playbook.md#weeks-3-to-6-diagnose), before anything changes. Without it, no later number means anything.
 - **Write each definition down,** with the person who checks it, and publish the list.
-- **Start with the sponsor's eight.** Add the rest as the data becomes reliable enough to use.
+- **Start with the sponsor's ten.** Add the rest as the data becomes reliable enough to use.
 - **Retire a measure no decision depends on,** the same test the PMO applies to its reports.

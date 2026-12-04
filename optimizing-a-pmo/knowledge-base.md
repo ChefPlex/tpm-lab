@@ -58,7 +58,7 @@ Whatever the tool, it has to do four things:
 Start with these, then follow what they turn up.
 
 1. "List every program and project in these documents, with its owner, its last reported status and the date of its last report."
-2. "Which programs were reported red or amber for more than three reporting periods in a row? What reason was given each time?"
+2. "Which programs were reported red or yellow for more than three reporting periods in a row? What reason was given each time?"
 3. "Which risks or dependencies appear in more than one program?"
 4. "Which decisions were requested in steering meetings and never recorded as made?"
 5. "What did earlier improvement efforts in this PMO try, and why did they stop?"

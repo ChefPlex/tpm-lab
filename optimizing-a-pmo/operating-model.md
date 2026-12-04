@@ -13,7 +13,7 @@ A CFO will ask what this returns. Agree a ledger with Finance and review it ever
 | Line | What it counts |
 |:---|:---|
 | PMO cost | The office's own fully loaded annual cost |
-| Capacity freed | Work stopped or merged through portfolio decisions, at loaded engineering cost |
+| Capacity freed | Work stopped or merged through portfolio decisions, and time, money or people released from work that stays green because it was given more than it needed, at loaded engineering cost |
 | Cost of delay | On the five biggest programs, estimated the way Finance and Product agree to |
 | Spend avoided | Commitments not made, vendors not engaged, duplicate work stopped |
 | Data still flowing | Capitalization and audit evidence confirmed intact |
@@ -34,11 +34,20 @@ Meet internal audit and security in the first week. Regulated change still needs
 
 ## Dashboards and comparisons
 
-- **Keep one portfolio view with red, amber and green.** Change what drives the colour: forecast against the team's own history, dependency age, decisions overdue. Run it beside the old dashboard for a quarter before retiring the old one. If the dashboard goes first, the people who still need that information will rebuild it in their own spreadsheets, and the data splits.
+- **Keep one portfolio view with red, yellow and green.** Change what drives the colour: forecast against the team's own history, dependency age, decisions overdue, risks past their trigger date, and spend against budget. Read the colours as a pattern over time, as in [First Principles](first-principles.md#reading-red-yellow-and-green). Run it beside the old dashboard for a quarter before retiring the old one. If the dashboard goes first, the people who still need that information will rebuild it in their own spreadsheets, and the data splits.
 - **Compare groups on forecast reliability, not output.** Does each group hit its own forecasts, and does its stated confidence come true about as often as it says? Ranking teams on output pushes them to optimize the ranking instead of the result.
 - **No targets on team delivery metrics.** Trends, owned by the teams, shown at team level. The full set of measures, and which carry targets, is in [Measuring a PMO](metrics.md).
 - **Check the data before it goes upward.** Sample the tracker data and publish the error rate before any automated status reaches leadership.
 - **Start with conversations, not integrations.** Build the data pipeline once you know which numbers matter.
+
+## Risk and cost
+
+Risk and cost oversight is one of the six reasons a PMO exists ([First Principles](first-principles.md#why-a-pmo-exists)), so it gets its own mechanism, not a line inside a status report.
+
+- **Risks as short records:** the risk, its owner, how likely and how bad, the response, and the date by which it turns into an issue if nothing is done. Each program keeps its own.
+- **Cross-program risks go to the portfolio review.** A risk that appears in two or more programs, or that one program cannot manage alone, is raised there with one owner and a date. That is the delegated oversight at work: the executive hears about it before it lands.
+- **Budget against plan for tiers 1 and 2.** Spend against the budget in the charter, every month, using Finance's numbers, with the forecast to completion shown as a range. A program trending over its range is a decision for the portfolio review, not a surprise at close.
+- **Keep the record.** Closed risks, what was tried and what worked go into the [knowledge base](knowledge-base.md), so the next program starts from them.
 
 ## Capacity, dependencies and decisions
 
@@ -54,7 +63,7 @@ Hold every recurring ritual to one test: a tool, that people actually use, that 
 | Mechanism | Purpose | Keep it light by |
 |:---|:---|:---|
 | Weekly delivery review | Decisions on blocked work | Only items that need a decision; written first |
-| Monthly portfolio review | Trades, and the gate on the riskiest tier | Every new yes names what it displaces |
+| Monthly portfolio review | Trades, the gate on the riskiest tier, cross-program risks and budget against plan | Every new yes names what it displaces; only risks that cross programs or need a decision |
 | Quarterly planning | Commit against real capacity | A fast path for small, reversible work, so it does not have to ride on a big initiative |
 | Readiness review | Launch safety on the top two tiers | It is a gate; say so |
 | Correction of errors | Learn from misses | Actions with an owner and a due date, never blame |
