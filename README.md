@@ -14,6 +14,7 @@ Everything here is in progress. Each folder starts with research, then a charter
 | [Change Impact](change-impact/) | Someone asks for one more change. Before you say yes, how far does it move the finish date, and what does it cost? | 🚧 In progress: method and worked example in first draft |
 | [A Personal Agent Stack](personal-agent-stack/) | You give an AI agent your mail, calendar, files and tools. How do you run it like a program, so you know what is working, what is only on paper, and what can stop it? | 🟢 Live: statuses derived from the system, dated |
 | [Optimizing a PMO](optimizing-a-pmo/) | You take over a PMO, and the business wants more value from it. The cause is usually the setup, not the people in it. What do you do first, and over the first year? | 🚧 In progress: first principles, stakeholders, the three levels, NPV, charters, playbook, operating model, evidence |
+| [Running a Contract Engagement](running-a-contract-engagement/) | You are the delivery vendor on a fixed-scope integration contract, sometimes under a prime contractor. How do you run it so nobody is surprised: not the customer by a cost, not you by unpaid work? | 🚧 In progress: version 1, drawn from one real engagement |
 
 ---
 
