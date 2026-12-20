@@ -1,14 +1,14 @@
 # Open Questions
 
-**Status:** 🚧 Live register, October 2026. Questions the research could not settle, and what would settle each one. Questions about the fictional company are answered by assumption in later work and labelled synthetic.
+**Status:** 🚧 Live register, October 2026; S1, S2 and S3 rechecked 20 December 2026. Questions the research could not settle, and what would settle each one. Questions about the fictional company are answered by assumption in later work and labelled synthetic.
 
 ## Standards and products to recheck
 
 | # | Question | Why it matters | What settles it | Recheck |
 |:---|:---|:---|:---|:---|
-| S1 | Is NIST IR 8547 still a draft, and are its 2030 and 2035 dates unchanged? | The only NIST timeline; programs quote it as final | CSRC page for IR 8547 | Quarterly |
-| S2 | Has the FAR proposed rule from EO 14412 been published, and how does it define "covered contractor"? | Turns guidance into a contract requirement for vendors to federal agencies by 2030-12-31 | Federal Register search | Monthly; due about 2026-12-19 |
-| S3 | When do draft-ietf-tls-mldsa and draft-ietf-tls-mlkem publish as RFCs? | Starts the clock on TLS authentication planning | RFC Editor queue | Monthly |
+| S1 | **Answered 20 December 2026.** NIST IR 8547 is final (27 October 2026). The 2030 and 2035 dates stand, and the 2030 date is now wider: the draft deprecated 112-bit algorithms after 2030, the final version deprecates all quantum-vulnerable ones. | The NIST timeline can now be quoted as final | [CSRC page for IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) | If revised |
+| S2 | Has the FAR proposed rule from EO 14412 been published, and how does it define "covered contractor"? | Turns guidance into a contract requirement for vendors to federal agencies by 2030-12-31 | Federal Register search. **20 December 2026: not published.** [FAR Case 2027-002](https://www.acq.osd.mil/dpap/dars/opencases/farcasenum/far.pdf) opened; a team was tasked on 16 December to draft the rule, report due 20 January 2027. "Covered contractor" is still undefined | After 2027-01-20, then monthly |
+| S3 | When do draft-ietf-tls-mldsa and draft-ietf-tls-mlkem publish as RFCs? | Starts the clock on TLS authentication planning | RFC Editor queue. **20 December 2026: neither published**; both are in the queue, "Awaiting First editor" | Monthly; next about 2027-01-20 |
 | S4 | When do Merkle Tree Certificates leave working-group draft, and do browsers put dates on their roadmap? | Public web authentication cannot move before this | IETF datatracker; Chromium roadmap page | Quarterly |
 | S5 | Is Google Cloud KMS ML-KEM generally available or still Preview? | The release notes and a product blog disagree | Release notes entry for KEMs | At next check |
 | S6 | When does Envoy 1.40 ship with the post-quantum default? | Moves the mesh path from "build from main" to "upgrade" | Envoy release notes | At release |
