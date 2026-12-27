@@ -1,6 +1,6 @@
 # What the Research Says
 
-**Status:** 🚧 Research, October 2026. Built on [sources.md](sources.md); every fact here has a dated source there. Labels: **fact** is in a primary source; **inference** is my reading of the facts; **recommendation** is what I would do.
+**Status:** 🚧 Research, October 2026; readiness table updated 27 December 2026. Built on [sources.md](sources.md); every fact here has a dated source there. Labels: **fact** is in a primary source; **inference** is my reading of the facts; **recommendation** is what I would do.
 
 ## The short version
 
@@ -14,10 +14,10 @@
 
 | Readiness | What falls here | Why |
 |:---|:---|:---|
-| **Ready for a lab prototype** | Hybrid TLS with OpenSSL 3.5 or Go 1.24; Envoy built from `main`; Istio's experimental `pqc` policy; ML-DSA keys in AWS KMS; a CBOM from source scanning | All available today; nothing here needs a production change |
-| **Ready for a bounded production pilot** | Hybrid TLS on calls to AWS KMS and Secrets Manager; edge TLS where clients already offer X25519MLKEM768; services on Go 1.24 or Kubernetes 1.33 | Standard published, supplier support generally available, and the negotiated group can be observed (CloudTrail, Envoy 1.39 logging) |
-| **Vendor-conditional** | Envoy's default (ships in 1.40, not yet released); Google Cloud KMS ML-KEM (Preview, with a conflicting blog); HSM fleets other than a validated line; Google load balancer default (planned October 2026) | The standard is ready; the specific product or version is not, or is not proven |
-| **Standards-conditional** | TLS server authentication with ML-DSA; Merkle Tree Certificates; composite certificates; ML-KEM in IKEv2; PQ KEMs in JOSE/COSE | Approved or in drafting, not yet published |
+| **Ready for a lab prototype** | Hybrid TLS with OpenSSL 3.5 or Go 1.24; Istio's experimental `pqc` policy; ML-DSA keys in AWS KMS; a CBOM from source scanning | All available today; nothing here needs a production change |
+| **Ready for a bounded production pilot** | Hybrid TLS on calls to AWS KMS and Secrets Manager; edge TLS where clients already offer X25519MLKEM768; services on Go 1.24 or Kubernetes 1.33; Envoy 1.40; Google Cloud load balancers | Standard published, supplier support generally available, and the negotiated group can be observed (CloudTrail, Envoy 1.39 logging) |
+| **Vendor-conditional** | Google Cloud KMS ML-KEM (Preview, with a conflicting blog); HSM fleets other than a validated line | The standard is ready; the specific product or version is not, or is not proven |
+| **Standards-conditional** | TLS server authentication with ML-DSA; Merkle Tree Certificates; ML-KEM in IKEv2; PQ KEMs in JOSE/COSE | Approved or in drafting, not yet published |
 | **Not mature** | Public web PKI with post-quantum certificates; Sigstore public signing; FN-DSA and HQC (no draft standards yet) | No date anyone can plan against |
 | **Needs the company's own data** | Which data must stay confidential for 10+ years; which services have no owner; which HSMs, CAs and appliances are in the fleet; which customers pin certificates or run old clients | Only discovery answers these |
 
@@ -81,11 +81,11 @@ This plan builds on two pieces about running encryption at scale: the [Encryptio
 
 This research started from an AI-written strategy draft. Checking it against primary sources changed several facts, which is the reason sources come first:
 
-- **The NIST timeline is still a draft,** and its "deprecated after 2030" applies only to 112-bit strength keys. Everything is "disallowed after 2035".
+- **The NIST timeline was still a draft in October 2026,** and that draft deprecated only 112-bit strength keys after 2030. The final version (27 October 2026) deprecates every approved strength after 2030 and disallows them all after 2035.
 - **RFC 9954 is the TLS hybrid design document,** not a general framework for combining key mechanisms.
 - **ML-DSA for signed tokens (JOSE/COSE) is already an RFC** (9964, May 2026), not "still a draft".
 - **Google Cloud KMS ML-KEM is Preview** in the release notes, despite a blog post calling it generally available. The signature algorithms are generally available.
-- **No OpenSSL post-quantum provider is FIPS-validated yet;** one HSM line is.
-- **Envoy's post-quantum default is merged but not released.**
+- **No OpenSSL post-quantum provider was FIPS-validated in October 2026;** one HSM line was. An OpenSSL provider followed on 13 November 2026.
+- **Envoy's post-quantum default was merged but not released** when this was checked on 12 October 2026. It shipped in 1.40 the next day.
 - **NIST did not state that HAWK's vulnerability left ML-KEM and ML-DSA unaffected.** That statement came from the researchers who found it.
 - **The draft missed the item with the most direct effect on a vendor:** an executive order directing a federal acquisition rule for contractors, with a 2030 deadline.

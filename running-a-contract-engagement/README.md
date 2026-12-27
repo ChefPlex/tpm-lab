@@ -10,7 +10,7 @@ I run delivery with an AI [Artificial Intelligence] assistant. This folder cover
 
 | Page | What it covers |
 |:---|:---|
-| [Playbook](playbook.md) | The parties, the split between the human lead and the AI assistant, twelve phases, the habits that protect the vendor, the checks from a team review, the folder skeleton, the invoice and the close-out checklist |
+| [Playbook](playbook.md) | The parties, the split between the human lead and the AI assistant, thirteen phases (0 to 12), the habits that protect the vendor, the checks from a team review, the folder skeleton, the invoice and the close-out checklist |
 | [Multi-model review](multi-model-review.md) | How to get independent reviews of the plan before it goes out: blind reviews, outside-in and inside-out reads, different model families, and a synthesis sorted into agreed, take, reject and unverified |
 
 Examples are illustrative. Nothing here describes a specific customer's, prime's or employer's systems or figures.

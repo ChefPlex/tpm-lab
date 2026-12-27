@@ -59,7 +59,7 @@ Multiply each year's net figure (benefits minus costs) by that year's discount f
 |:---|:---|:---|:---|:---|:---|:---|
 | Factor | 1.000 | 0.909 | 0.826 | 0.751 | 0.683 | 0.621 |
 
-⚠️ **The spreadsheet trap.** The `NPV` function in Excel and Google Sheets treats the first value as one year away, so it discounts this year's figure too. Put this year's figure outside the function: `= year0 + NPV(rate, year1:yearN)`. Getting this wrong understates the result, by about 9 percent in the example below.
+**The spreadsheet trap.** The `NPV` function in Excel and Google Sheets treats the first value as one year away, so it discounts this year's figure too. Put this year's figure outside the function: `= year0 + NPV(rate, year1:yearN)`. Getting this wrong understates the result, by about 9 percent in the example below.
 
 ## Worked example
 

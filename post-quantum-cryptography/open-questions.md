@@ -1,6 +1,6 @@
 # Open Questions
 
-**Status:** 🚧 Live register, October 2026; S1, S2 and S3 rechecked 20 December 2026. Questions the research could not settle, and what would settle each one. Questions about the fictional company are answered by assumption in later work and labelled synthetic.
+**Status:** 🚧 Live register, October 2026; S1, S2 and S3 rechecked 20 December 2026; S6 and S8 answered 27 December 2026. Questions the research could not settle, and what would settle each one. Questions about the fictional company are answered by assumption in later work and labelled synthetic.
 
 ## Standards and products to recheck
 
@@ -9,11 +9,11 @@
 | S1 | **Answered 20 December 2026.** NIST IR 8547 is final (27 October 2026). The 2030 and 2035 dates stand, and the 2030 date is now wider: the draft deprecated 112-bit algorithms after 2030, the final version deprecates all quantum-vulnerable ones. | The NIST timeline can now be quoted as final | [CSRC page for IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) | If revised |
 | S2 | Has the FAR proposed rule from EO 14412 been published, and how does it define "covered contractor"? | Turns guidance into a contract requirement for vendors to federal agencies by 2030-12-31 | Federal Register search. **20 December 2026: not published.** [FAR Case 2027-002](https://www.acq.osd.mil/dpap/dars/opencases/farcasenum/far.pdf) opened; a team was tasked on 16 December to draft the rule, report due 20 January 2027. "Covered contractor" is still undefined | After 2027-01-20, then monthly |
 | S3 | When do draft-ietf-tls-mldsa and draft-ietf-tls-mlkem publish as RFCs? | Starts the clock on TLS authentication planning | RFC Editor queue. **20 December 2026: neither published**; both are in the queue, "Awaiting First editor" | Monthly; next about 2027-01-20 |
-| S4 | When do Merkle Tree Certificates leave working-group draft, and do browsers put dates on their roadmap? | Public web authentication cannot move before this | IETF datatracker; Chromium roadmap page | Quarterly |
+| S4 | When do Merkle Tree Certificates leave working-group draft, and do browsers put dates on their roadmap? | Public web authentication cannot move before this | IETF datatracker; Chromium roadmap page. **27 December 2026: in working-group last call** (version 09, 2 December) | Quarterly |
 | S5 | Is Google Cloud KMS ML-KEM generally available or still Preview? | The release notes and a product blog disagree | Release notes entry for KEMs | At next check |
-| S6 | When does Envoy 1.40 ship with the post-quantum default? | Moves the mesh path from "build from main" to "upgrade" | Envoy release notes | At release |
+| S6 | **Answered 27 December 2026.** Envoy 1.40 shipped on 13 October 2026 with X25519MLKEM768 in the default curves, upstream and downstream. | Moves the mesh path from "build from main" to "upgrade" | [Envoy 1.40 release notes](https://github.com/envoyproxy/envoy/releases/tag/v1.40.0) | Closed |
 | S7 | Which HSM lines have a CMVP certificate listing ML-KEM and ML-DSA? | Only one line is validated today; root keys live in HSMs | CMVP search, vendor by vendor | Quarterly |
-| S8 | When does a validated OpenSSL provider include ML-KEM and ML-DSA? | Many FIPS-scoped services run on it | CMVP modules-in-process list | Quarterly |
+| S8 | **Answered 27 December 2026.** An OpenSSL FIPS provider listing ML-KEM, ML-DSA and SLH-DSA was first validated on 13 November 2026. Still to confirm: which provider version it covers. | Many FIPS-scoped services run on it | [CMVP certificate 5586](https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5586) and its security policy | Once, for the version |
 | S9 | Are FN-DSA (FIPS 206) and HQC drafts published? | Smaller signatures; a backup KEM | CSRC FIPS list | Quarterly |
 | S10 | What did the 2022 CNSA 2.0 per-category timeline say, and is it still current? | Some vendors still quote 2033 dates from it | The archived NSA advisory | Once |
 | S12 | Which cryptography is affected by the AI-found discoveries the US government reported on 2026-12-02, and does it include any of the replacement algorithms? | Decides whether the first cohort changes, and whether a replacement algorithm is itself at risk | A NIST, NSA or CISA advisory that names algorithms; the issuers' pages in [sources.md](sources.md) section 3 | Weekly until named |

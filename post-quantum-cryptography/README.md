@@ -1,6 +1,6 @@
 # Post-Quantum Cryptography
 
-**Status:** 🚧 In progress: research checked October 2026, with the December 2026 statements added on 3 December; charter and first-90-days plan in first draft
+**Status:** 🚧 In progress: research checked October 2026, with the December 2026 statements added on 3 December and product and standards status updated on 27 December; charter and first-90-days plan in first draft
 
 How you would upgrade cryptography across a very large enterprise, many clouds, many engineering teams and hundreds of services, for the move to post-quantum algorithms. The enterprise is fictional, **Meridian Cloud Systems**: no specific company's systems or figures appear here.
 
@@ -20,7 +20,7 @@ One question drives it: if we needed to replace an algorithm across our highest-
 | [The First 90 Days](first-90-days.md) | Weeks 1 to 4 in full, weeks 5 to 13 in outline, and the three gates |
 | [Risk Tiers and Risk Register](risk-register.md) | First draft: how a data path is tiered by exposure, the delivery risks, and what the monthly executive review sees |
 | [Open Questions](open-questions.md) | What the research could not settle, and what would settle it |
-| [Backlog and Work Log](backlog.md) | The next ten pieces of work, with what "done" means |
+| [Backlog and Work Log](backlog.md) | The next pieces of work, in order, with what "done" means |
 
 Still to come: the inventory model and a synthetic inventory, architecture decision records, the capacity model, test plans, metrics, and the multiyear roadmap.
 

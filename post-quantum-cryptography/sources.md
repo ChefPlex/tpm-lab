@@ -1,19 +1,19 @@
 # Sources and Standards Status
 
-**Status:** 🚧 Research, checked **12 October 2026**; the two December 2026 statements in section 3 were read on **3 December 2026**; IR 8547, the FAR case and the two TLS drafts were rechecked on **20 December 2026**. Every row was read in the issuing body's own page or document on its date. Standards and products in this area change monthly; recheck any row older than a quarter before relying on it.
+**Status:** 🚧 Research, checked **12 October 2026**; the two December 2026 statements in section 3 were read on **3 December 2026**; IR 8547, the FAR case and the two TLS drafts were rechecked on **20 December 2026**; composite signatures, Merkle Tree Certificates, OpenSSL, Envoy and Google Cloud Load Balancing were rechecked on **27 December 2026**. Every row was read in the issuing body's own page or document on its date. Standards and products in this area change monthly; recheck any row older than a quarter before relying on it.
 
 **Labels.** **Final** = a published standard or RFC. **Draft** = published for comment or approved and waiting, not yet final. **Vendor-documented** = the supplier's own docs say so; not tested here. **Unverified** = a source exists but the exact wording was not confirmed. **Guidance** = not binding on anyone.
 
 ## What a program can plan against today
 
-| Question | Short answer, as of 12 Oct 2026 |
+| Question | Short answer, as of 12 Oct 2026, updated 27 Dec 2026 |
 |:---|:---|
 | Are the replacement algorithms final? | **Yes.** ML-KEM, ML-DSA and SLH-DSA, all August 2024. |
 | Can TLS use them for key exchange? | **Yes.** Hybrid groups are a Proposed Standard RFC (August 2026), and Chrome, Firefox, Apple's OS 26 family, OpenSSL 3.5 and Go already offer them by default. |
 | Can TLS use them for certificates and server authentication? | **Not yet.** The ML-DSA-in-TLS document is approved but not published; Merkle Tree Certificates are a working-group draft. Browsers have a roadmap with no dates. |
 | Can a private CA issue post-quantum certificates? | **Standards yes** (ML-DSA, SLH-DSA and ML-KEM in X.509 are RFCs). Relying-party support is the open question. |
-| Is there a FIPS 140-3 validated module with ML-KEM and ML-DSA? | **Yes, at least one HSM.** Most libraries and HSM lines are still in validation. |
-| When do the old algorithms go away? | **No final NIST date.** NIST's transition plan is still a 2024 draft proposing "deprecated after 2030" (112-bit strength only) and "disallowed after 2035". |
+| Is there a FIPS 140-3 validated module with ML-KEM and ML-DSA? | **Yes, at least one HSM line, and an OpenSSL provider since November 2026.** Many other libraries and HSM lines are still in validation. |
+| When do the old algorithms go away? | **Deprecated after 2030, disallowed after 2035.** NIST IR 8547, final since 27 October 2026, covers every approved strength. Federal high value assets and high impact systems have earlier dates. |
 | Who is legally required to migrate? | **US federal agencies and national security systems.** Contractors are next, through a planned acquisition rule. Everyone else is guidance or contract. |
 | Is a quantum computer the only threat? | **No, as of 2 December 2026.** The US government reports that AI companies "have disclosed discoveries that impact the security of some cryptography currently in use", assessed as not "an immediate and widespread threat". Which cryptography was not disclosed. See section 3. |
 
@@ -44,12 +44,12 @@
 | Hybrid key exchange design for TLS 1.3 | RFC 9954 | Jul 2026 | Final (Informational). TLS only, not a general KEM framework | [rfc-editor.org](https://www.rfc-editor.org/info/rfc9954) |
 | Pure ML-KEM groups for TLS | draft-ietf-tls-mlkem | 2026 | Draft, approved, in the RFC Editor queue | [datatracker](https://datatracker.ietf.org/doc/draft-ietf-tls-mlkem/) |
 | ML-DSA for TLS authentication | draft-ietf-tls-mldsa | 2026 | Draft, approved, in the RFC Editor queue | [datatracker](https://datatracker.ietf.org/doc/draft-ietf-tls-mldsa/) |
-| Merkle Tree Certificates | draft-ietf-plants-merkle-tree-certs | 2026-10-07 | Working-group draft | [datatracker](https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/) |
+| Merkle Tree Certificates | draft-ietf-plants-merkle-tree-certs-09 | 2026-12-02 | Draft, in working-group last call | [datatracker](https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/) |
 | ML-DSA in X.509 | RFC 9881 | Oct 2025 | Final | [rfc-editor.org](https://www.rfc-editor.org/info/rfc9881) |
 | SLH-DSA in X.509 | RFC 9909 | Dec 2025 | Final | [rfc-editor.org](https://www.rfc-editor.org/info/rfc9909) |
 | ML-KEM in X.509 | RFC 9935 | Mar 2026 | Final | [rfc-editor.org](https://www.rfc-editor.org/info/rfc9935) |
 | KEMs in CMS; ML-KEM in CMS | RFC 9629; RFC 9936 | Aug 2024; Mar 2026 | Final | [rfc-editor.org](https://www.rfc-editor.org/info/rfc9936) |
-| Composite (hybrid) signatures for X.509 | draft-ietf-lamps-pq-composite-sigs | 2026 | Draft, approved, being edited | [datatracker](https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-sigs/) |
+| Composite (hybrid) signatures for X.509 | RFC 10073 | Nov 2026 | Final (Standards Track) | [rfc-editor.org](https://www.rfc-editor.org/info/rfc10073) |
 | ML-DSA for JOSE and COSE (signed tokens) | RFC 9964 | May 2026 | Final | [rfc-editor.org](https://www.rfc-editor.org/info/rfc9964) |
 | PQ KEMs and SLH-DSA for JOSE/COSE | two drafts | 2026 | Drafts | [datatracker](https://datatracker.ietf.org/doc/draft-ietf-jose-pqc-kem/) |
 | SSH hybrid ML-KEM key exchange | RFC 10042 | Aug 2026 | Final (Informational). OpenSSH default since 10.0 (April 2025); 10.1 warns on non-PQ key exchange | [rfc-editor.org](https://www.rfc-editor.org/info/rfc10042) · [openssh.com](https://www.openssh.com/pq.html) |
@@ -86,11 +86,11 @@
 
 | Supplier and product | Version | What it does | Function | Status | FIPS context | Source |
 |:---|:---|:---|:---|:---|:---|:---|
-| OpenSSL | 3.5 (Apr 2025), LTS to 2030 | ML-KEM, ML-DSA, SLH-DSA; X25519MLKEM768 in the default key share | Both | Released | The project's validated provider is 3.1.2; the 3.5 provider is in CMVP review | [openssl-library.org](https://openssl-library.org/news/openssl-3.5-notes/) |
+| OpenSSL | 3.5 (Apr 2025), LTS to 2030 | ML-KEM, ML-DSA, SLH-DSA; X25519MLKEM768 in the default key share | Both | Released | **Validated:** CMVP #5586, FIPS 140-3, first validated 2026-11-13, lists ML-KEM, ML-DSA and SLH-DSA. The certificate page shows no version number, so check the security policy for the version it covers | [openssl-library.org](https://openssl-library.org/news/openssl-3.5-notes/) · [csrc.nist.gov](https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5586) |
 | Go | 1.24 | X25519MLKEM768 on by default | Key establishment | Released | Not checked | [go.dev](https://go.dev/doc/go1.24) |
 | Kubernetes | 1.33 | Hybrid TLS by default, inherited from Go 1.24 | Key establishment | Released | n/a | [kubernetes.dev](https://kubernetes.dev/blog/2025/07/18/pqc-in-k8s/) |
 | Java; .NET | JDK 24; .NET 10 | ML-KEM and ML-DSA APIs (.NET marks SLH-DSA and composite as experimental) | Both | Released | Not checked | [openjdk.org](https://openjdk.org/jeps/496) · [Microsoft](https://devblogs.microsoft.com/dotnet/post-quantum-cryptography-in-dotnet/) |
-| Envoy | 1.40 (unreleased) | X25519MLKEM768 in default curves on `main`; 1.39 can log the negotiated group | Key establishment | **Default not yet in a release** | "FIPS builds" is a build flavour, not validation | [github.com/envoyproxy](https://github.com/envoyproxy/envoy/blob/main/docs/root/intro/arch_overview/security/ssl.rst) |
+| Envoy | 1.40 (Oct 2026) | X25519MLKEM768 in the default curves for upstream and downstream TLS; 1.39 and later can log the negotiated group | Key establishment | Released | "FIPS builds" is a build flavour, not validation | [github.com/envoyproxy](https://github.com/envoyproxy/envoy/releases/tag/v1.40.0) |
 | Istio | 1.27+ | `COMPLIANCE_POLICY=pqc` forces TLS 1.3 and X25519MLKEM768 | Key establishment | **Experimental** | Separate from the FIPS policies | [github.com/istio](https://github.com/istio/istio/blob/master/pkg/features/security.go) |
 | AWS KMS | all Regions | Hybrid PQ TLS on all endpoints; CloudTrail shows the negotiated group | Key establishment | Generally available | Available on FIPS endpoints | [docs.aws.amazon.com](https://docs.aws.amazon.com/kms/latest/developerguide/pqtls.html) |
 | AWS KMS | ML-DSA-44/65/87 | Signing keys | Signatures | Generally available (Jun 2025) | Keys held in validated HSMs; certificate boundary not checked | [docs.aws.amazon.com](https://docs.aws.amazon.com/kms/latest/developerguide/mldsa.html) |
@@ -98,7 +98,7 @@
 | AWS CloudHSM | SDK 5.18.0, hsm2m.medium | ML-DSA keys, sign, verify | Signatures | FIPS mode from 2026-09-01 | No certificate checked | [docs.aws.amazon.com](https://docs.aws.amazon.com/cloudhsm/latest/userguide/cloudhsm_cli-key-generate-asymmetric-pair-mldsa.html) |
 | Google Cloud KMS | software keys only | ML-DSA, SLH-DSA | Signatures | Generally available (release notes 2026-07-16) | No HSM protection level | [cloud.google.com](https://docs.cloud.google.com/kms/docs/release-notes) |
 | Google Cloud KMS | software keys only | ML-KEM-768, ML-KEM-1024, X-Wing | Key establishment | **Preview** in the release notes; a July 2026 blog says GA. The sources conflict. | None stated | [cloud.google.com](https://docs.cloud.google.com/kms/docs/algorithms) |
-| Google Cloud Load Balancing | 7 load balancer types | X25519MLKEM768 | Key establishment | Opt-in; default from October 2026; always on after October 2027 | Not stated | [cloud.google.com](https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls) |
+| Google Cloud Load Balancing | 7 load balancer types | X25519MLKEM768 | Key establishment | On by default since October 2026; can be deferred until October 2027, then always on | Not stated | [cloud.google.com](https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls) |
 | Thales Luna T7 | CMVP **#5450** | ML-KEM and ML-DSA as approved algorithms | Both | Validated 2026-07-29, FIPS 140-3 Level 3 | **Validated** | [csrc.nist.gov](https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5450) |
 | Entrust nShield 5s | CMVP #5329 | Current certificate lists **no** PQC algorithms; PQC firmware in CMVP review | Both (vendor claim) | Not validated for PQC | In review | [csrc.nist.gov](https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/5329) |
 | Utimaco u.trust | Quantum Protect | ML-KEM, ML-DSA, LMS | Both (vendor claim) | Algorithm tests passed (CAVP); module in validation | Not validated | [utimaco.com](https://utimaco.com/news/blog-posts/utimacos-nist-validated-pqc-algorithms-setting-standard-future-data-security) |

@@ -91,7 +91,7 @@ Before the proposal went out, the AI assistant ran a seven-role internal review 
 | **The customer's own testing gets a script,** with entry and exit criteria and a defect owner | 10 | "Customer testing complete" was a milestone with no work item behind it |
 | **Every platform fact that drives the design has a saved source,** or is listed as a spike | 1, 6 | Several design-critical claims had no source |
 
-⚠️ **The seven reviewers were one model in seven roles.** Treat their agreement as coverage, not proof. The outside reviews and the customer's own environment are the independent checks. [Multi-model review](multi-model-review.md) covers how to get those.
+**The seven reviewers were one model in seven roles.** Treat their agreement as coverage, not proof. The outside reviews and the customer's own environment are the independent checks. [Multi-model review](multi-model-review.md) covers how to get those.
 
 ## Method sources
 
@@ -103,7 +103,7 @@ My own templates, read from the vendor's side: RACI, ADR, RAID [Risks, Assumptio
 
 **The rule that makes the folder safe to work in: only `outbound/` ever leaves.** Everything else may name the AI assistant, internal gates, effort estimates and the rate. Outbound documents are written for their reader, carry document control and a revision history, go out as PDF, and pass a leak check before they go.
 
-**The skeleton.** The outbound documents are the reusable templates. Rename `-prime` to the prime's name.
+**The skeleton.** The outbound documents are the reusable templates in the [Engagement Kit](https://github.com/ChefPlex/tpm-templates/tree/main/engagement-kit). Rename `-prime` to the prime's name.
 
 ```
 <client>/
