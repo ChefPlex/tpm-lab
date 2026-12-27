@@ -24,7 +24,7 @@
 
 ## 1. Outcomes, by cryptographic function
 
-Each function has its own definition of done. One blended percentage would hide the gap between them.
+Each function has its own definition of done. One blended percentage would hide the gap between them. Customers running US national security systems have a stricter profile: ML-KEM-1024 for key establishment, and a parallel PKI rather than hybrid certificates ([sources.md](sources.md) §3).
 
 | Function | Outcome we want | How we will know | Target status |
 |:---|:---|:---|:---|

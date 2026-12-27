@@ -48,7 +48,7 @@ The lifetime cut-offs follow the planning rule in the research: lifetime plus mi
 
 ### Symmetric ciphers and hashing
 
-These are in scope for the **inventory**, and they are a review, not a migration. AES-256 stays: NSA's CNSA 2.0 keeps it for all classification levels (fact). Shorter symmetric keys and hash sizes are listed and checked against the approved profile (recommendation). The exact CNSA 2.0 hash requirements were **not checked** in this research.
+These are in scope for the **inventory**, and they are a review, not a migration. AES-256 stays: NSA's CNSA 2.0 keeps it for all classification levels (fact). Shorter symmetric keys and hash sizes are listed and checked against the approved profile (recommendation). For hashing, CNSA 2.0 requires SHA-384 or SHA-512; SHA-3 is allowed only inside hardware, such as boot integrity checks, or where an approved algorithm calls for it (fact, NSA FAQ v2.2 in [sources.md](sources.md) §3).
 
 ### How the tier drives the program
 

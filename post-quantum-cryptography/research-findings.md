@@ -60,7 +60,7 @@ A customer request may cross public TLS to the edge, then internal TLS or mTLS t
 
 And **"capable" is not "used"**. A server that supports X25519MLKEM768 protects nothing if no client negotiates it. Credit goes to observed negotiated groups, which the major platforms now let you see (fact: CloudTrail `tlsDetails`, Envoy's `%DOWNSTREAM_TLS_GROUP%`).
 
-**And "on by default" may not be the approved profile.** NSA's December 2026 advisory tells organizations to look for elliptic curves other than P-384 and P-521 (fact, [sources.md](sources.md) section 3). The hybrid most products now turn on by default, X25519MLKEM768, uses X25519, which is neither. A company selling into national security systems may need the P-384 hybrid, SecP384r1MLKEM1024, instead (inference). Check which profile each customer group requires before counting a default as done (recommendation).
+**And "on by default" may not be the approved profile.** For US national security systems, CNSA 2.0 requires ML-KEM-1024 (fact, [sources.md](sources.md) section 3). The hybrid most products now turn on by default, X25519MLKEM768, uses ML-KEM-768, so it does not meet that requirement (inference). NSA does not require a hybrid, and where it has given public guidance on one, only the hybrid it identified counts as compliant (fact). Check which profile each customer group requires before counting a default as done (recommendation).
 
 ## Where the encryption-program lessons land
 
