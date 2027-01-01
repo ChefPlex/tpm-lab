@@ -2,6 +2,8 @@
 
 **The path:** question → two searches → one combined list → re-sort → fill a fixed budget → passages with their sources
 
+![Flowchart. A question goes to a search by meaning. If the best match is not close enough, the system says "nothing relevant" and stops. If it is, a search by exact words runs, the two lists are combined, the best 50 passages are re-sorted by a second model, a budget of about 2,400 tokens is filled best first, and the passages come back with their file, line and date.](images/small-rag-flow.png)
+
 | Step | What happens | Why it is there |
 |:---|:---|:---|
 | 1. Split and index | About 1,600 files become about 16,700 passages. Each one is stored with its file, line and date. | A whole file is too much to hand over. A passage can be cited. |
