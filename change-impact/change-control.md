@@ -41,6 +41,8 @@ The vendor sets only what it charges the prime. What the prime charges the custo
 
 ## The process
 
+![Flowchart of change control. A requested change is written down, sized within 2 business days, checked for security triggers, priced, and offered as options: add or swap, absorb, or defer. No work starts until every needed signature is in, and deferred changes go to the version 2 list.](images/change-control.png)
+
 | Step | What happens | Who | Clock |
 |:---|:---|:---|:---|
 | 1. Write it down | One paragraph: what changes, who asked and why, needed by when. Logged with a CR number | Vendor | The day it is seen |
